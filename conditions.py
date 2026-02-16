@@ -14,16 +14,14 @@ def sqare_numbers():
 
 def negative_number():
     counter = 0
-    while True:
+    get_number = 0
+    while get_number >= 0:
         try:
             get_number = int(input("Введите число: "))
+            if get_number >= 0:
+                counter += 1
         except ValueError:
-            print("Введите число!")
-            continue
-        if get_number < 0:
-            break
-        else:
-            counter += 1
+            print("Введено не число, введите число!")
 
     print("Попыток ввода:", counter)
 
