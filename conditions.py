@@ -18,8 +18,7 @@ def negative_number():
     while get_number >= 0:
         try:
             get_number = int(input("Введите число: "))
-            if get_number >= 0:
-                counter += 1
+            counter += 1
         except ValueError:
             print("Введено не число, введите число!")
 
@@ -29,3 +28,4 @@ def negative_number():
 sum_of_numbers()
 sqare_numbers()
 negative_number()
+
